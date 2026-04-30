@@ -1,0 +1,46 @@
+# ForestEngine .gitattributes
+# Default: let Git auto-detect text vs. binary and normalize line endings on commit.
+* text=auto
+
+# Source files: store as LF (Git normalizes on commit).
+*.cpp   text eol=lf
+*.h     text eol=lf
+*.hpp   text eol=lf
+*.inl   text eol=lf
+*.c     text eol=lf
+*.hlsl  text eol=lf
+*.hlsli text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+
+# Windows-native scripts: must remain CRLF on disk.
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# MSBuild project files: text but VS-managed; let auto-normalization handle them
+# (no explicit eol — falls under * text=auto).
+
+# Binary assets: don't diff or merge.
+*.fbx   binary
+*.dds   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.bmp   binary
+*.gif   binary
+*.wav   binary
+*.ogg   binary
+*.mp3   binary
+*.flac  binary
+*.ttf   binary
+*.otf   binary
+*.lib   binary
+*.dll   binary
+*.pdb   binary
+*.exe   binary
+*.bin   binary
+*.cso   binary
+*.ico   binary
+*.tex   binary
+*.tlog  binary

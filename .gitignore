@@ -5,6 +5,15 @@
 
 /*
 !/.gitignore
+!/.clang-format
+!/.gitattributes
+!/Engine_exclude_list.txt
+!/EngineCopy.bat
+!/ForestEngine.sln
+!/LibraryCopy.bat
+!/Scripts_exclude_list.txt
+!/ScriptsCopy.bat
+!/vcpkg.json
 !/CodeGen/
 !/Project/
 !/vcpkg_installed/

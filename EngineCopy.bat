@@ -1,0 +1,5 @@
+del /q /f ".\External\Include\Engine\*.*"
+xcopy /s /y  /exclude:Engine_exclude_list.txt ".\Project\Engine\*.h" ".\External\Include\Engine"
+xcopy /s /y  /exclude:Engine_exclude_list.txt ".\Project\Engine\*.inl" ".\External\Include\Engine"
+xcopy /s /y  /exclude:Engine_exclude_list.txt ".\Project\Engine\*.hlsl" ".\OutputFile\content\shader"
+xcopy /s /y  /exclude:Engine_exclude_list.txt ".\Project\Engine\*.hlsli" ".\OutputFile\content\shader"
