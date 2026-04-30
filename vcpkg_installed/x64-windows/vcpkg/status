@@ -1,0 +1,58 @@
+Package: stb
+Version: 2024-07-29
+Port-Version: 1
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6a9d88a76550fe7d19f053cc0f8bb5937a9cd3a6dc23c73ec4700cb8f8910624
+Description: public domain header-only libraries
+Status: install ok installed
+
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b3817532ce24239c2dfa1856fa2517e74c30b3a7f634bf827dc65d2e5ae7f1f5
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a0d7edb6a01215359a4029723e8ee2d8cbbe69f4fd84cdd6e752d4c5403f7cca
+Status: install ok installed
+
+Package: directxmath
+Version: 2025-04-03
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 45d7bbe5463c0a0a4ed40fceb8e8eaf272ba2ce0189628bade3ff06d5f6560eb
+Description: DirectXMath SIMD C++ math library
+Status: install ok installed
+
+Package: directxmesh
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 466792bced115375dcea5dc394fdab9eb6d74dcf4f2bc3e3e11b57f9c7049fdf
+Description: DirectXMesh geometry processing library
+Status: install ok installed
+
+Package: directxtex
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5aa2dbe617251c792f7343a49d3876fbcc7655a014a191382fa38a87f4783863
+Description: DirectXTex texture processing library
+Default-Features: dx11
+Status: install ok installed
+
+Package: directxtex
+Feature: dx11
+Architecture: x64-windows
+Multi-Arch: same
+Description: Build with DirectX11 support
+Status: install ok installed
+

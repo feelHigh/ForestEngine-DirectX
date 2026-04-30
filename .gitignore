@@ -1,0 +1,63 @@
+# === Whitelist mode ===
+# Only the listed top-level entries are tracked. Everything else is excluded.
+# Excluded per request: .claude/ .omc/ External/ Include/ Library/ OutputFile/
+# Plus all other root-level files (Visual Studio configs, helper scripts, etc.).
+
+/*
+!/.gitignore
+!/CodeGen/
+!/Project/
+!/vcpkg_installed/
+
+# Exclude harness/tooling state anywhere in the tree
+.claude/
+.omc/
+
+# === Build artifacts inside tracked folders ===
+# x64/ holds compiled outputs that exceed GitHub's 100 MB per-file limit.
+Project/**/x64/
+Project/**/UnityBuild/
+Project/CodeGen/CodeGen/
+
+# Compiler / linker outputs
+*.cso
+*.recipe
+*.tlog
+*.idb
+*.lib
+*.pch
+*.ilk
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.exp
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.tmp
+*.tlh
+*.tli
+*.tlb
+*.exe
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# Visual Studio cache
+.vs/
+ipch/
+
+# Logs
+*.log
+*.binlog

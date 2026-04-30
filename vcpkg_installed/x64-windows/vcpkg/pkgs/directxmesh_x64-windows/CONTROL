@@ -1,0 +1,7 @@
+Package: directxmesh
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 466792bced115375dcea5dc394fdab9eb6d74dcf4f2bc3e3e11b57f9c7049fdf
+Description: DirectXMesh geometry processing library

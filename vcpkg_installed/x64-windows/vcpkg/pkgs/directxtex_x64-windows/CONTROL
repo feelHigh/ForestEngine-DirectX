@@ -1,0 +1,14 @@
+Package: directxtex
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5aa2dbe617251c792f7343a49d3876fbcc7655a014a191382fa38a87f4783863
+Description: DirectXTex texture processing library
+Default-Features: dx11
+
+Package: directxtex
+Feature: dx11
+Architecture: x64-windows
+Multi-Arch: same
+Description: Build with DirectX11 support

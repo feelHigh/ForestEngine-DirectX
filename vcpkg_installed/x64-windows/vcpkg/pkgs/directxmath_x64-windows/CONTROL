@@ -1,0 +1,7 @@
+Package: directxmath
+Version: 2025-04-03
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 45d7bbe5463c0a0a4ed40fceb8e8eaf272ba2ce0189628bade3ff06d5f6560eb
+Description: DirectXMath SIMD C++ math library
